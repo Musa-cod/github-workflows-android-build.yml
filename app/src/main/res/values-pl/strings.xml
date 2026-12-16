@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Notatki</string>
+    <string name="nav_notebooks">Notatniki</string>
+    <string name="nav_search">Szukaj</string>
+    <string name="nav_favorites">Ulubione</string>
+    <string name="nav_archive">Archiwum</string>
+    <string name="nav_settings">Ustawienia</string>
+    <string name="nav_trash">Kosz</string>
+    <string name="new_note">Nowa notatka</string>
+    <string name="save">Zapisz</string>
+    <string name="cancel">Anuluj</string>
+    <string name="delete">Usuń</string>
+</resources>

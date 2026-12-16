@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">កំណត់ត្រា</string>
+    <string name="nav_notebooks">សៀវភៅកំណត់ត្រា</string>
+    <string name="nav_search">ស្វែងរក</string>
+    <string name="nav_favorites">សំណព្វ</string>
+    <string name="nav_archive">បណ្ណសារ</string>
+    <string name="nav_settings">ការកំណត់</string>
+    <string name="new_note">កំណត់ត្រាថ្មី</string>
+    <string name="save">រក្សាទុក</string>
+</resources>

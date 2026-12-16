@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Notoj</string>
+    <string name="nav_notebooks">Notlibroj</string>
+    <string name="nav_search">Serĉi</string>
+    <string name="nav_favorites">Plej ŝatataj</string>
+    <string name="nav_archive">Arkivo</string>
+    <string name="nav_settings">Agordoj</string>
+    <string name="new_note">Nova Noto</string>
+    <string name="save">Konservi</string>
+</resources>

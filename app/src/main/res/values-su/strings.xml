@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Catetan</string>
+    <string name="nav_notebooks">Buku Catetan</string>
+    <string name="nav_search">Pilari</string>
+    <string name="nav_favorites">Paporit</string>
+    <string name="nav_archive">Arsip</string>
+    <string name="nav_settings">Setélan</string>
+    <string name="new_note">Catetan Anyar</string>
+    <string name="save">Simpen</string>
+</resources>

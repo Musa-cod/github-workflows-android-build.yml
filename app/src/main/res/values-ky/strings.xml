@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Жазуулар</string>
+    <string name="nav_notebooks">Дептерлер</string>
+    <string name="nav_search">Издөө</string>
+    <string name="nav_favorites">Тандалгандар</string>
+    <string name="nav_archive">Архив</string>
+    <string name="nav_settings">Жөндөөлөр</string>
+    <string name="new_note">Жаңы жазуу</string>
+    <string name="save">Сактоо</string>
+</resources>

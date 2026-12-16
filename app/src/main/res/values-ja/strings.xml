@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">ノート</string>
+    <string name="nav_notebooks">ノートブック</string>
+    <string name="nav_search">検索</string>
+    <string name="nav_favorites">お気に入り</string>
+    <string name="nav_archive">アーカイブ</string>
+    <string name="nav_settings">設定</string>
+    <string name="nav_trash">ゴミ箱</string>
+    <string name="new_note">新規ノート</string>
+    <string name="save">保存</string>
+    <string name="cancel">キャンセル</string>
+    <string name="delete">削除</string>
+</resources>

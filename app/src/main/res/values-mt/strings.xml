@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Noti</string>
+    <string name="nav_notebooks">Kotba</string>
+    <string name="nav_search">Fittex</string>
+    <string name="nav_favorites">Favoriti</string>
+    <string name="nav_archive">Arkivju</string>
+    <string name="nav_settings">Settings</string>
+    <string name="new_note">Nota Ġdida</string>
+    <string name="save">Issejvja</string>
+</resources>

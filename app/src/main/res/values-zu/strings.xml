@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Amanothi</string>
+    <string name="nav_notebooks">Izincwadi</string>
+    <string name="nav_search">Sesha</string>
+    <string name="nav_favorites">Izintandokazi</string>
+    <string name="nav_archive">Ingobo</string>
+    <string name="nav_settings">Izilungiselelo</string>
+    <string name="new_note">Inothi Elisha</string>
+    <string name="save">Londoloza</string>
+</resources>

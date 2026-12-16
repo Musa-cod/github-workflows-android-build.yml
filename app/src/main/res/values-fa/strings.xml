@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">اینک‌والت</string>
+    <string name="app_tagline">دفترچه رمزگذاری‌شده و استودیوی نوشتن</string>
+    <string name="nav_notes">یادداشت‌ها</string>
+    <string name="nav_notebooks">دفترچه‌ها</string>
+    <string name="nav_search">جستجو</string>
+    <string name="nav_favorites">علاقه‌مندی‌ها</string>
+    <string name="nav_archive">بایگانی</string>
+    <string name="nav_settings">تنظیمات</string>
+    <string name="nav_trash">سطل زباله</string>
+    <string name="onboarding_title_1">اندیشه‌های شما، کاملاً امن</string>
+    <string name="onboarding_desc_1">تمامی یادداشت‌ها و پیوست‌ها با SQLCipher و Android Keystore رمزگذاری می‌شوند.</string>
+    <string name="onboarding_next">بعدی</string>
+    <string name="onboarding_skip">رد شدن</string>
+    <string name="onboarding_get_started">شروع کنید</string>
+    <string name="lock_title">اینک‌والت قفل است</string>
+    <string name="lock_unlock_button">باز کردن</string>
+    <string name="lock_biometric_button">باز کردن با بیومتریک</string>
+    <string name="cancel">لغو</string>
+    <string name="confirm">تأیید</string>
+    <string name="save">ذخیره</string>
+    <string name="delete">حذف</string>
+    <string name="close">بستن</string>
+    <string name="new_note">یادداشت جدید</string>
+    <string name="untitled_note">یادداشت بدون عنوان</string>
+    <string name="empty_notes_title">گاوصندوق شما آماده است</string>
+    <string name="all_notes">همه یادداشت‌ها</string>
+    <string name="create_notebook">دفترچه جدید</string>
+    <string name="tags">برچسب‌ها</string>
+    <string name="note_title_hint">عنوان</string>
+    <string name="note_content_hint">یادداشت خود را اینجا بنویسید...</string>
+    <string name="saving">در حال ذخیره...</string>
+    <string name="saved">ذخیره شد</string>
+    <string name="checklist">چک‌لیست</string>
+    <string name="attachments">پیوست‌ها</string>
+    <string name="reminder">یادآور</string>
+    <string name="version_history">تاریخچه نسخه‌ها</string>
+    <string name="ai_assistant">دستیار هوش مصنوعی Gemini</string>
+    <string name="search_hint">جستجو در یادداشت‌ها...</string>
+    <string name="settings_appearance">ظاهر و فونت‌ها</string>
+    <string name="settings_language">زبان و منطقه</string>
+    <string name="select_language">زبان برنامه</string>
+    <string name="settings_security">حریم خصوصی و امنیت</string>
+    <string name="settings_ai">دستیار نوشتن هوش مصنوعی</string>
+    <string name="settings_backup">پشتیبان‌گیری و بازیابی</string>
+</resources>

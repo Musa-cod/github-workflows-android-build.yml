@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Muistiinpanot</string>
+    <string name="nav_notebooks">Muistikirjat</string>
+    <string name="nav_search">Haku</string>
+    <string name="nav_favorites">Suosikit</string>
+    <string name="nav_archive">Arkisto</string>
+    <string name="nav_settings">Asetukset</string>
+    <string name="new_note">Uusi muistiinpano</string>
+    <string name="save">Tallenna</string>
+</resources>

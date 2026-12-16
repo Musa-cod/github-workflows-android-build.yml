@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Poznámky</string>
+    <string name="nav_notebooks">Zápisníky</string>
+    <string name="nav_search">Hľadať</string>
+    <string name="nav_favorites">Obľúbené</string>
+    <string name="nav_archive">Archív</string>
+    <string name="nav_settings">Nastavenia</string>
+    <string name="new_note">Nová poznámka</string>
+    <string name="save">Uložiť</string>
+</resources>

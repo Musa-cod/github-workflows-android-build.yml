@@ -1,0 +1,6 @@
+{
+  "name": "InkVault",
+  "description": "Encrypted offline-first Android notebook with rich text formatting, notebooks & tags, biometric lock, encrypted backups, 80+ languages with RTL support, and optional user-keyed Gemini writing assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

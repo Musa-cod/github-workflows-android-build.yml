@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Anteckningar</string>
+    <string name="nav_notebooks">Anteckningsböcker</string>
+    <string name="nav_search">Sök</string>
+    <string name="nav_favorites">Favoriter</string>
+    <string name="nav_archive">Arkiv</string>
+    <string name="nav_settings">Inställningar</string>
+    <string name="new_note">Ny anteckning</string>
+    <string name="save">Spara</string>
+</resources>

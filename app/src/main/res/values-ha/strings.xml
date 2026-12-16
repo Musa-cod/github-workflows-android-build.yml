@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Bayanan kula</string>
+    <string name="nav_notebooks">Littattafan rubutu</string>
+    <string name="nav_search">Bincika</string>
+    <string name="nav_favorites">Abubuwan so</string>
+    <string name="nav_archive">Tarihi</string>
+    <string name="nav_settings">Saituna</string>
+    <string name="new_note">Sabon bayani</string>
+    <string name="save">Ajiye</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">פתקים</string>
+    <string name="nav_notebooks">מחברות</string>
+    <string name="nav_search">חיפוש</string>
+    <string name="nav_favorites">מועדפים</string>
+    <string name="nav_archive">ארכיון</string>
+    <string name="nav_settings">הגדרות</string>
+    <string name="nav_trash">אשפה</string>
+    <string name="new_note">פתק חדש</string>
+    <string name="save">שמור</string>
+    <string name="cancel">ביטול</string>
+    <string name="delete">מחק</string>
+</resources>

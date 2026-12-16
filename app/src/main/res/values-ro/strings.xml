@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Notițe</string>
+    <string name="nav_notebooks">Carnete</string>
+    <string name="nav_search">Căutare</string>
+    <string name="nav_favorites">Favorite</string>
+    <string name="nav_archive">Arhivă</string>
+    <string name="nav_settings">Setări</string>
+    <string name="new_note">Notiță nouă</string>
+    <string name="save">Salvează</string>
+</resources>

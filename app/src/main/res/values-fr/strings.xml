@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_notebooks">Carnets</string>
+    <string name="nav_search">Rechercher</string>
+    <string name="nav_favorites">Favoris</string>
+    <string name="nav_archive">Archives</string>
+    <string name="nav_settings">Paramètres</string>
+    <string name="nav_trash">Corbeille</string>
+    <string name="new_note">Nouvelle note</string>
+    <string name="save">Enregistrer</string>
+    <string name="cancel">Annuler</string>
+    <string name="delete">Supprimer</string>
+    <string name="settings_appearance">Apparence et polices</string>
+    <string name="settings_language">Langue et région</string>
+    <string name="settings_security">Confidentialité et sécurité</string>
+    <string name="settings_ai">Assistant Gemini</string>
+    <string name="settings_backup">Sauvegarde et restauration</string>
+</resources>

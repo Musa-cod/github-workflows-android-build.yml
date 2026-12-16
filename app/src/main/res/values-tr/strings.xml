@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Notlar</string>
+    <string name="nav_notebooks">Defterler</string>
+    <string name="nav_search">Ara</string>
+    <string name="nav_favorites">Favoriler</string>
+    <string name="nav_archive">Arşiv</string>
+    <string name="nav_settings">Ayarlar</string>
+    <string name="nav_trash">Çöp Kutusu</string>
+    <string name="new_note">Yeni Not</string>
+    <string name="save">Kaydet</string>
+    <string name="cancel">İptal</string>
+    <string name="delete">Sil</string>
+    <string name="settings_appearance">Görünüm ve Yazı Tipi</string>
+    <string name="settings_language">Dil ve Bölge</string>
+    <string name="settings_security">Gizlilik ve Güvenlik</string>
+    <string name="settings_ai">Gemini Yapay Zeka</string>
+    <string name="settings_backup">Yedekleme ve Geri Yükleme</string>
+</resources>

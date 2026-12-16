@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Тэмдэглэл</string>
+    <string name="nav_notebooks">Дэвтэр</string>
+    <string name="nav_search">Хайх</string>
+    <string name="nav_favorites">Дуртай</string>
+    <string name="nav_archive">Архив</string>
+    <string name="nav_settings">Тохиргоо</string>
+    <string name="new_note">Шинэ тэмдэглэл</string>
+    <string name="save">Хадгалах</string>
+</resources>

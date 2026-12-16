@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Նշումներ</string>
+    <string name="nav_notebooks">Տետրեր</string>
+    <string name="nav_search">Որոնում</string>
+    <string name="nav_favorites">Ընտրյալներ</string>
+    <string name="nav_archive">Արխիվ</string>
+    <string name="nav_settings">Կարգավորումներ</string>
+    <string name="new_note">Նոր նշում</string>
+    <string name="save">Պահպանել</string>
+</resources>

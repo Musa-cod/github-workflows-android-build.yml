@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Jegyzetek</string>
+    <string name="nav_notebooks">Jegyzetfüzetek</string>
+    <string name="nav_search">Keresés</string>
+    <string name="nav_favorites">Kedvencek</string>
+    <string name="nav_archive">Archívum</string>
+    <string name="nav_settings">Beállítások</string>
+    <string name="new_note">Új jegyzet</string>
+    <string name="save">Mentés</string>
+</resources>

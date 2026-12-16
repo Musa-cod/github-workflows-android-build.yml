@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Shënime</string>
+    <string name="nav_notebooks">Fletore</string>
+    <string name="nav_search">Kërko</string>
+    <string name="nav_favorites">Të preferuarat</string>
+    <string name="nav_archive">Arkiv</string>
+    <string name="nav_settings">Cilësimet</string>
+    <string name="new_note">Shënim i ri</string>
+    <string name="save">Ruaj</string>
+</resources>

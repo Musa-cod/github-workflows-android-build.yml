@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Inyandiko</string>
+    <string name="nav_notebooks">Amakayi</string>
+    <string name="nav_search">Shakisha</string>
+    <string name="nav_favorites">Ibyakunzwe</string>
+    <string name="nav_archive">Ububiko</string>
+    <string name="nav_settings">Igenamiterere</string>
+    <string name="new_note">Inyandiko Nshya</string>
+    <string name="save">Bika</string>
+</resources>

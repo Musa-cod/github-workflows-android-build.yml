@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">ማስታወሻዎች</string>
+    <string name="nav_notebooks">ማስታወሻ ደብተሮች</string>
+    <string name="nav_search">ፈልግ</string>
+    <string name="nav_favorites">ተወዳጆች</string>
+    <string name="nav_archive">ማህደር</string>
+    <string name="nav_settings">ቅንብሮች</string>
+    <string name="new_note">አዲስ ማስታወሻ</string>
+    <string name="save">አስቀምጥ</string>
+</resources>

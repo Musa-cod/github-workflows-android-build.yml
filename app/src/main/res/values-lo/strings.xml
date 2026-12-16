@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">ບັນທຶກ</string>
+    <string name="nav_notebooks">ປຶ້ມບັນທຶກ</string>
+    <string name="nav_search">ຄົ້ນຫາ</string>
+    <string name="nav_favorites">ລາຍການໂປດ</string>
+    <string name="nav_archive">ແຟ້ມເກັບ</string>
+    <string name="nav_settings">ການຕັ້ງຄ່າ</string>
+    <string name="new_note">ບັນທຶກໃໝ່</string>
+    <string name="save">ບັນທຶກ</string>
+</resources>

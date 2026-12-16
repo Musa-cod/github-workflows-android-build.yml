@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Nodiadau</string>
+    <string name="nav_notebooks">Llyfrau nodiadau</string>
+    <string name="nav_search">Chwilio</string>
+    <string name="nav_favorites">Ffefrynnau</string>
+    <string name="nav_archive">Archif</string>
+    <string name="nav_settings">Gosodiadau</string>
+    <string name="new_note">Nodyn Newydd</string>
+    <string name="save">Cadw</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">గమనికలు</string>
+    <string name="nav_notebooks">నోట్‌బుక్స్</string>
+    <string name="nav_search">వెతకండి</string>
+    <string name="nav_favorites">ఇష్టమైనవి</string>
+    <string name="nav_archive">ఆర్కైవ్</string>
+    <string name="nav_settings">సెట్టింగ్‌లు</string>
+    <string name="new_note">కొత్త గమనిక</string>
+    <string name="save">సేవ్</string>
+</resources>

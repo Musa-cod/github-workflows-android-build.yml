@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Nota</string>
+    <string name="nav_notebooks">Buku Nota</string>
+    <string name="nav_search">Cari</string>
+    <string name="nav_favorites">Kegemaran</string>
+    <string name="nav_archive">Arkib</string>
+    <string name="nav_settings">Tetapan</string>
+    <string name="nav_trash">Sampah</string>
+    <string name="new_note">Nota Baharu</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Padam</string>
+</resources>

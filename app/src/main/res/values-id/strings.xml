@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Catatan</string>
+    <string name="nav_notebooks">Buku Catatan</string>
+    <string name="nav_search">Cari</string>
+    <string name="nav_favorites">Favorit</string>
+    <string name="nav_archive">Arsip</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="nav_trash">Sampah</string>
+    <string name="new_note">Catatan Baru</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+</resources>

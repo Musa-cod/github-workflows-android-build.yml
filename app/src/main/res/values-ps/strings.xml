@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">یادداشتونه</string>
+    <string name="nav_notebooks">کتابچې</string>
+    <string name="nav_search">لټون</string>
+    <string name="nav_favorites">غوره شوي</string>
+    <string name="nav_archive">آرشیف</string>
+    <string name="nav_settings">تنظیمات</string>
+    <string name="nav_trash">کثافات</string>
+    <string name="new_note">نوی یادداشت</string>
+    <string name="save">خوندي کول</string>
+    <string name="cancel">لغوه</string>
+    <string name="delete">حذف</string>
+</resources>

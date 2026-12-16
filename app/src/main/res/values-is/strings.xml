@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Minnispunktar</string>
+    <string name="nav_notebooks">Minnisbækur</string>
+    <string name="nav_search">Leita</string>
+    <string name="nav_favorites">Eftirlæti</string>
+    <string name="nav_archive">Geymsla</string>
+    <string name="nav_settings">Stillingar</string>
+    <string name="new_note">Nýr minnispunktur</string>
+    <string name="save">Vista</string>
+</resources>

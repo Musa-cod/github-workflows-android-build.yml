@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Märkmed</string>
+    <string name="nav_notebooks">Märkmikud</string>
+    <string name="nav_search">Otsi</string>
+    <string name="nav_favorites">Lemmikud</string>
+    <string name="nav_archive">Arhiiv</string>
+    <string name="nav_settings">Seaded</string>
+    <string name="new_note">Uus märge</string>
+    <string name="save">Salvesta</string>
+</resources>

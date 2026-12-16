@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Užrašai</string>
+    <string name="nav_notebooks">Užrašinės</string>
+    <string name="nav_search">Ieškoti</string>
+    <string name="nav_favorites">Mėgstamiausi</string>
+    <string name="nav_archive">Archyvas</string>
+    <string name="nav_settings">Nustatymai</string>
+    <string name="new_note">Naujas užrašas</string>
+    <string name="save">Išsaugoti</string>
+</resources>

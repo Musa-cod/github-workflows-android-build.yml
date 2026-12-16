@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Oharrak</string>
+    <string name="nav_notebooks">Koadernoak</string>
+    <string name="nav_search">Bilatu</string>
+    <string name="nav_favorites">Gogokoak</string>
+    <string name="nav_archive">Artxiboa</string>
+    <string name="nav_settings">Ezarpenak</string>
+    <string name="new_note">Ohar berria</string>
+    <string name="save">Gorde</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Ndetu</string>
+    <string name="nav_notebooks">Akwụkwọ ndetu</string>
+    <string name="nav_search">Chọọ</string>
+    <string name="nav_favorites">Ọkacha mmasị</string>
+    <string name="nav_archive">Ebe nchekwa</string>
+    <string name="nav_settings">Ntọala</string>
+    <string name="new_note">Ndetu ọhụrụ</string>
+    <string name="save">Chekwaa</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Qoraallo</string>
+    <string name="nav_notebooks">Buugag</string>
+    <string name="nav_search">Raadi</string>
+    <string name="nav_favorites">Jecel</string>
+    <string name="nav_archive">Kayd</string>
+    <string name="nav_settings">Dejinta</string>
+    <string name="new_note">Qoraal Cusub</string>
+    <string name="save">Kaydi</string>
+</resources>

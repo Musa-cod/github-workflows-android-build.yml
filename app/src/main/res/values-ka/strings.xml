@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">ჩანაწერები</string>
+    <string name="nav_notebooks">ბლოკნოტები</string>
+    <string name="nav_search">ძებნა</string>
+    <string name="nav_favorites">რჩეულები</string>
+    <string name="nav_archive">არქივი</string>
+    <string name="nav_settings">პარამეტრები</string>
+    <string name="new_note">ახალი ჩანაწერი</string>
+    <string name="save">შენახვა</string>
+</resources>

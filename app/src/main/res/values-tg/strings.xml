@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Ёддоштҳо</string>
+    <string name="nav_notebooks">Дафтарчаҳо</string>
+    <string name="nav_search">Ҷустуҷӯ</string>
+    <string name="nav_favorites">Дӯстдошта</string>
+    <string name="nav_archive">Бойгонӣ</string>
+    <string name="nav_settings">Танзимот</string>
+    <string name="new_note">Ёддошти нав</string>
+    <string name="save">Захира</string>
+</resources>

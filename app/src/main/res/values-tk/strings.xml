@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Bellikler</string>
+    <string name="nav_notebooks">Depderler</string>
+    <string name="nav_search">Gözle</string>
+    <string name="nav_favorites">Halananlar</string>
+    <string name="nav_archive">Arhiw</string>
+    <string name="nav_settings">Sazlamalar</string>
+    <string name="new_note">Täze bellik</string>
+    <string name="save">Ýatda sakla</string>
+</resources>

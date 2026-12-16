@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">笔记</string>
+    <string name="nav_notebooks">笔记本</string>
+    <string name="nav_search">搜索</string>
+    <string name="nav_favorites">收藏</string>
+    <string name="nav_archive">归档</string>
+    <string name="nav_settings">设置</string>
+    <string name="nav_trash">废纸篓</string>
+    <string name="new_note">新建笔记</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="settings_appearance">外观与字体</string>
+    <string name="settings_language">语言与地区</string>
+    <string name="settings_security">隐私与安全</string>
+    <string name="settings_ai">Gemini AI 助手</string>
+    <string name="settings_backup">备份与恢复</string>
+</resources>

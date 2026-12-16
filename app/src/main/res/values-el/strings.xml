@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Σημειώσεις</string>
+    <string name="nav_notebooks">Σημειωματάρια</string>
+    <string name="nav_search">Αναζήτηση</string>
+    <string name="nav_favorites">Αγαπημένα</string>
+    <string name="nav_archive">Αρχείο</string>
+    <string name="nav_settings">Ρυθμίσεις</string>
+    <string name="new_note">Νέα σημείωση</string>
+    <string name="save">Αποθήκευση</string>
+</resources>

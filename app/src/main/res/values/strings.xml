@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="app_tagline">Encrypted Notebook &amp; Private Writing Studio</string>
+
+    <!-- Notifications & Widget -->
+    <string name="notification_channel_reminders">Note Reminders</string>
+    <string name="notification_channel_reminders_desc">Scheduled alerts for your InkVault notes</string>
+    <string name="reminder_notification_body">Tap to open your note in InkVault</string>
+    <string name="widget_description">Quick view of your pinned and recent InkVault notes</string>
+    <string name="locked_note_preview">Locked note (encrypted)</string>
+
+    <!-- Navigation -->
+    <string name="nav_notes">Notes</string>
+    <string name="nav_notebooks">Notebooks</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_archive">Archive</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_trash">Trash</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Your Thoughts, Encrypted</string>
+    <string name="onboarding_desc_1">Every note, attachment, and checklist is encrypted locally with SQLCipher and Android Keystore.</string>
+    <string name="onboarding_title_2">Rich Writing &amp; Organization</string>
+    <string name="onboarding_desc_2">Format with Markdown, reorder checklists, nest notebooks, record voice memos, and browse version history.</string>
+    <string name="onboarding_title_3">95+ Languages &amp; Optional AI</string>
+    <string name="onboarding_desc_3">Switch languages anytime with full Urdu, Arabic &amp; Persian RTL support, plus optional Gemini writing tools.</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_get_started">Open InkVault</string>
+
+    <!-- Lock Screen -->
+    <string name="lock_title">InkVault Locked</string>
+    <string name="lock_subtitle">Enter your PIN or password to unlock your encrypted notes</string>
+    <string name="lock_pin_label">PIN / Password</string>
+    <string name="lock_unlock_button">Unlock</string>
+    <string name="lock_biometric_button">Unlock with Biometrics</string>
+    <string name="lock_biometric_subtitle">Verify your identity to access InkVault</string>
+    <string name="lock_invalid_pin">Incorrect PIN or password</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="close">Close</string>
+
+    <!-- Home & Notes -->
+    <string name="new_note">New Note</string>
+    <string name="voice_note_dictate">Voice-to-Text Note</string>
+    <string name="untitled_note">Untitled Note</string>
+    <string name="empty_notes_title">Your vault is ready</string>
+    <string name="empty_notes_subtitle">Tap New Note or use voice dictation to start writing securely.</string>
+    <string name="pinned">Pinned</string>
+    <string name="pin">Pin</string>
+    <string name="unpin">Unpin</string>
+    <string name="favorite">Favorite</string>
+    <string name="unfavorite">Remove Favorite</string>
+    <string name="archive">Archive</string>
+    <string name="unarchive">Unarchive</string>
+    <string name="restore">Restore</string>
+    <string name="delete_forever">Delete Forever</string>
+    <string name="move_to_trash">Move to Trash</string>
+    <string name="sort_by">Sort</string>
+    <string name="sort_updated">Last Updated</string>
+    <string name="sort_created">Date Created</string>
+    <string name="sort_title">Title (A-Z)</string>
+    <string name="sort_custom">Custom Drag Order</string>
+    <string name="drag_reorder_hint">Drag handle to reorder</string>
+    <string name="all_notes">All Notes</string>
+
+    <!-- Notebooks & Tags -->
+    <string name="create_notebook">New Notebook</string>
+    <string name="notebook_name">Notebook Name</string>
+    <string name="parent_notebook_optional">Parent Folder (Optional)</string>
+    <string name="no_parent_root">Root Level</string>
+    <string name="tags">Tags</string>
+    <string name="add_tag">Add tag</string>
+
+    <!-- Editor -->
+    <string name="note_title_hint">Title</string>
+    <string name="note_content_hint">Write your note in Markdown or use the formatting bar below...</string>
+    <string name="preview_mode">Preview</string>
+    <string name="edit_mode">Edit</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="saving">Saving...</string>
+    <string name="saved">Saved</string>
+    <string name="checklist">Checklist</string>
+    <string name="add_checklist_item">Add checklist item</string>
+    <string name="attachments">Attachments</string>
+    <string name="attach_image">Image</string>
+    <string name="attach_audio">Voice Memo</string>
+    <string name="stop_recording">Stop Rec</string>
+    <string name="attach_file">File</string>
+    <string name="dictate">Dictate</string>
+    <string name="reminder">Reminder</string>
+    <string name="clear_reminder">Clear Reminder</string>
+    <string name="version_history">Version History</string>
+    <string name="restore_version">Restore Version</string>
+    <string name="lock_note">Lock Note</string>
+    <string name="unlock_note">Unlock Note</string>
+    <string name="remove_note_lock">Remove Lock</string>
+    <string name="note_password_prompt">Enter password for this note (min 4 chars)</string>
+    <string name="export_note">Export Note</string>
+    <string name="share_note">Share Note</string>
+    <string name="share_as_text">Share as Text</string>
+    <string name="share_as_pdf">Share as PDF</string>
+    <string name="share_as_image">Share as Image</string>
+    <string name="ai_assistant">Gemini AI Assistant</string>
+    <string name="ai_summarize">Summarize</string>
+    <string name="ai_rewrite">Rewrite</string>
+    <string name="ai_expand">Expand</string>
+    <string name="ai_fix_grammar">Fix Grammar</string>
+    <string name="ai_translate">Translate</string>
+    <string name="ai_generate_title">Generate Title</string>
+    <string name="ai_generate_tags">Generate Tags</string>
+    <string name="ai_create_todo">Create To-Do List</string>
+    <string name="ai_ask_placeholder">Ask AI a question about this note...</string>
+    <string name="ai_apply">Apply to Note</string>
+
+    <!-- Search -->
+    <string name="search_hint">Search notes, tags, or content...</string>
+    <string name="filter_all">All</string>
+    <string name="filter_images">Images</string>
+    <string name="filter_audio">Audio</string>
+    <string name="filter_files">Files</string>
+    <string name="filter_today">Today</string>
+    <string name="filter_7_days">7 Days</string>
+    <string name="filter_30_days">30 Days</string>
+    <string name="include_archived">Include Archived</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">Appearance &amp; Typography</string>
+    <string name="theme_mode">Theme Mode</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_amoled">AMOLED Black</string>
+    <string name="dynamic_color">Material You Dynamic Color</string>
+    <string name="color_theme_presets">Color Theme Presets</string>
+    <string name="custom_color_picker">Custom Accent Color</string>
+    <string name="font_family">Font Family</string>
+    <string name="font_size">Font Size</string>
+    <string name="line_spacing">Line Spacing</string>
+
+    <string name="settings_language">Language &amp; Region</string>
+    <string name="select_language">App Language</string>
+    <string name="search_languages">Search 95+ languages...</string>
+
+    <string name="settings_security">Privacy &amp; Security</string>
+    <string name="enable_app_lock">App Lock (PIN / Password)</string>
+    <string name="enable_biometric">Biometric Unlock</string>
+    <string name="auto_lock_timeout">Auto-Lock Timeout</string>
+    <string name="screenshot_protection">Screenshot Protection (FLAG_SECURE)</string>
+
+    <string name="settings_ai">AI Writing Assistant (Gemini)</string>
+    <string name="gemini_api_key">Gemini API Key (Encrypted locally)</string>
+    <string name="writing_style">AI Writing Style</string>
+
+    <string name="settings_backup">Backup, Restore &amp; Import</string>
+    <string name="create_local_backup">Create Encrypted .zip Backup</string>
+    <string name="restore_backup">Restore from Encrypted .zip</string>
+    <string name="backup_to_drive_saf">Backup to Google Drive / Cloud (SAF)</string>
+    <string name="scheduled_backups">Scheduled Auto-Backup</string>
+    <string name="max_kept_backups">Max Kept Backups</string>
+    <string name="import_txt_md">Import .txt or .md Note</string>
+</resources>

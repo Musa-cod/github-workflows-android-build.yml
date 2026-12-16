@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Qaydlar</string>
+    <string name="nav_notebooks">Daftarlar</string>
+    <string name="nav_search">Qidirish</string>
+    <string name="nav_favorites">Sevimlilar</string>
+    <string name="nav_archive">Arxiv</string>
+    <string name="nav_settings">Sozlamalar</string>
+    <string name="new_note">Yangi qayd</string>
+    <string name="save">Saqlash</string>
+</resources>

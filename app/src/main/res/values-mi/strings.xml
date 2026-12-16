@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Tuhipoka</string>
+    <string name="nav_notebooks">Pukapuka</string>
+    <string name="nav_search">Rapu</string>
+    <string name="nav_favorites">Makau</string>
+    <string name="nav_archive">Pūranga</string>
+    <string name="nav_settings">Tautuhinga</string>
+    <string name="new_note">Tuhipoka Hou</string>
+    <string name="save">Tiaki</string>
+</resources>

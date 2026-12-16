@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Naoty</string>
+    <string name="nav_notebooks">Kahie</string>
+    <string name="nav_search">Hikaroka</string>
+    <string name="nav_favorites">Tiako</string>
+    <string name="nav_archive">Tahiry</string>
+    <string name="nav_settings">Fikirana</string>
+    <string name="new_note">Naoty Vaovao</string>
+    <string name="save">Tehirizo</string>
+</resources>

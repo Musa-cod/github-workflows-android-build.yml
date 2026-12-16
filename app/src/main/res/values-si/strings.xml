@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">සටහන්</string>
+    <string name="nav_notebooks">සටහන් පොත්</string>
+    <string name="nav_search">සොයන්න</string>
+    <string name="nav_favorites">ප්‍රියතම</string>
+    <string name="nav_archive">සංරක්ෂිත</string>
+    <string name="nav_settings">සැකසුම්</string>
+    <string name="new_note">නව සටහන</string>
+    <string name="save">සුරකින්න</string>
+</resources>

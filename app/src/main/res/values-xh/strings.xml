@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Amanqaku</string>
+    <string name="nav_notebooks">Iincwadi</string>
+    <string name="nav_search">Khangela</string>
+    <string name="nav_favorites">Ezithandwayo</string>
+    <string name="nav_archive">Ugcino</string>
+    <string name="nav_settings">Iisetingi</string>
+    <string name="new_note">Inqaku Elitsha</string>
+    <string name="save">Gcina</string>
+</resources>

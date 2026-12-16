@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">নোট</string>
+    <string name="nav_notebooks">নোটবুক</string>
+    <string name="nav_search">অনুসন্ধান</string>
+    <string name="nav_favorites">প্রিয়</string>
+    <string name="nav_archive">আর্কাইভ</string>
+    <string name="nav_settings">সেটিংস</string>
+    <string name="nav_trash">ট্র্যাশ</string>
+    <string name="new_note">নতুন নোট</string>
+    <string name="save">সংরক্ষণ</string>
+    <string name="cancel">বাতিল</string>
+    <string name="delete">মুছুন</string>
+</resources>

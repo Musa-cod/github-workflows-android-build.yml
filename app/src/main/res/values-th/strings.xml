@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">บันทึก</string>
+    <string name="nav_notebooks">สมุดบันทึก</string>
+    <string name="nav_search">ค้นหา</string>
+    <string name="nav_favorites">รายการโปรด</string>
+    <string name="nav_archive">คลังเก็บ</string>
+    <string name="nav_settings">การตั้งค่า</string>
+    <string name="nav_trash">ถังขยะ</string>
+    <string name="new_note">บันทึกใหม่</string>
+    <string name="save">บันทึก</string>
+    <string name="cancel">ยกเลิก</string>
+    <string name="delete">ลบ</string>
+</resources>

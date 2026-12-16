@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Нататкі</string>
+    <string name="nav_notebooks">Нататнікі</string>
+    <string name="nav_search">Пошук</string>
+    <string name="nav_favorites">Абранае</string>
+    <string name="nav_archive">Архіў</string>
+    <string name="nav_settings">Налады</string>
+    <string name="new_note">Новая нататка</string>
+    <string name="save">Захаваць</string>
+</resources>

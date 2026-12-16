@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Белешке</string>
+    <string name="nav_notebooks">Бележнице</string>
+    <string name="nav_search">Претрага</string>
+    <string name="nav_favorites">Омиљено</string>
+    <string name="nav_archive">Архива</string>
+    <string name="nav_settings">Подешавања</string>
+    <string name="new_note">Нова белешка</string>
+    <string name="save">Сачувај</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Mga Tala</string>
+    <string name="nav_notebooks">Mga Kwaderno</string>
+    <string name="nav_search">Maghanap</string>
+    <string name="nav_favorites">Mga Paborito</string>
+    <string name="nav_archive">Sinupan</string>
+    <string name="nav_settings">Mga Setting</string>
+    <string name="nav_trash">Basurahan</string>
+    <string name="new_note">Bagong Tala</string>
+    <string name="save">I-save</string>
+    <string name="cancel">Kanselahin</string>
+    <string name="delete">Tanggalin</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Àwọn àkọsílẹ̀</string>
+    <string name="nav_notebooks">Àwọn ìwé àkọsílẹ̀</string>
+    <string name="nav_search">Ṣàwárí</string>
+    <string name="nav_favorites">Àwọn ààyò</string>
+    <string name="nav_archive">Àpamọ́</string>
+    <string name="nav_settings">Ètò</string>
+    <string name="new_note">Àkọsílẹ̀ tuntun</string>
+    <string name="save">Fipamọ́</string>
+</resources>

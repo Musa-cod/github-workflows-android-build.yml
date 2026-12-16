@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Notas</string>
+    <string name="nav_notebooks">Cadernos</string>
+    <string name="nav_search">Buscar</string>
+    <string name="nav_favorites">Favoritos</string>
+    <string name="nav_archive">Arquivo</string>
+    <string name="nav_settings">Axustes</string>
+    <string name="new_note">Nova nota</string>
+    <string name="save">Gardar</string>
+</resources>

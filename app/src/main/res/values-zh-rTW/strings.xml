@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">筆記</string>
+    <string name="nav_notebooks">筆記本</string>
+    <string name="nav_search">搜尋</string>
+    <string name="nav_favorites">最愛</string>
+    <string name="nav_archive">封存</string>
+    <string name="nav_settings">設定</string>
+    <string name="new_note">新增筆記</string>
+    <string name="save">儲存</string>
+    <string name="cancel">取消</string>
+</resources>

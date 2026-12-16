@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InkVault</string>
+    <string name="nav_notes">Nótaí</string>
+    <string name="nav_notebooks">Leabhair nótaí</string>
+    <string name="nav_search">Cuardaigh</string>
+    <string name="nav_favorites">Ceanáin</string>
+    <string name="nav_archive">Cartlann</string>
+    <string name="nav_settings">Socruithe</string>
+    <string name="new_note">Nóta Nua</string>
+    <string name="save">Sábháil</string>
+</resources>
