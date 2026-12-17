@@ -1,4 +1,4 @@
-herename: Android APK Build & Test
+name: Android APK Build & Test
 
 on:
   push:
